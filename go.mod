@@ -3,10 +3,10 @@ module github.com/toyamagu-2021/argocd-mcp-server
 go 1.27.4
 
 require (
-	github.com/argoproj/argo-cd/gitops-engine/v3 v3.6.3
-	github.com/argoproj/argo-cd/v3 v3.6.3
+	github.com/argoproj/argo-cd/gitops-engine/v3 v3.6.4
+	github.com/argoproj/argo-cd/v3 v3.6.4
 	github.com/gogo/protobuf v1.3.2
-	github.com/mark3labs/mcp-go v1.6.0
+	github.com/mark3labs/mcp-go v1.7.0
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/mock v0.6.0
